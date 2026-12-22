@@ -120,7 +120,7 @@ TVBoxOSC/
 │       └── res/                        # 布局、资源、raw 网页控制台
 ├── quickjs/                            # QuickJS Android 模块（Java + JNI）
 ├── xwalk/                              # Crosswalk 运行时压缩包（不参与 Gradle 编译）
-├── wiki/                               # 项目 Code Wiki
+├── docs/wiki/                          # 项目 Code Wiki
 ├── build.gradle / settings.gradle / gradle.properties
 ├── BUILD_GUIDE.md
 └── README.md
@@ -128,7 +128,7 @@ TVBoxOSC/
 
 ## 文档
 
-- 完整代码 Wiki 见 [wiki/README.md](./wiki/README.md)，覆盖架构、启动配置、UI、数据层、数据源与爬虫、播放器、直播、远程控制、网盘、工具类、构建调试与关键类速查。
+- 完整代码 Wiki 见 [docs/wiki/README.md](./docs/wiki/README.md)，覆盖架构、启动配置、UI、数据层、数据源与爬虫、播放器、直播、远程控制、网盘、工具类、构建调试与关键类速查。
 
 ## 依赖与编译说明
 
@@ -136,7 +136,7 @@ TVBoxOSC/
 - 原生库：`app/src/main/jniLibs/<abi>/` 下为 IJK（`libijk*.so`）、P2P（`libp2p.so`）、迅雷 SDK（`libxl_*.so`）；QuickJS 原生库在 `quickjs/src/main/jniLibs/<abi>/`。
 - XWalk 运行时：仓库 `xwalk/` 目录自带 4 个 ABI 的 `crosswalk-apks-23.53.589.4-*.zip`，运行期由 `XWalkUtils` 下载或从该包解压加载。
 - 签名：当前 `app/build.gradle` 使用根目录 `tvbox.keystore` 示例密钥（密码 `tvbox123`），正式发布请替换为自己的 keystore。
-- 更多构建与排错说明见 [BUILD_GUIDE.md](./BUILD_GUIDE.md) 与 [wiki/12-构建运行与调试.md](./wiki/12-构建运行与调试.md)。
+- 更多构建与排错说明见 [BUILD_GUIDE.md](./BUILD_GUIDE.md) 与 [docs/wiki/12-构建运行与调试.md](./docs/wiki/12-构建运行与调试.md)。
 
 ## 注意事项
 
