@@ -1,6 +1,8 @@
 # Built application files
 *.apk
 *.aar
+# 保留本地依赖库 aar（如 xwalk_shared_library），避免 clone 后无法编译
+!app/libs/*.aar
 *.ap_
 *.aab
 
