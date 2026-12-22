@@ -6,6 +6,19 @@ TVBoxOSC 是一个 Android 端影视聚合播放器（TV / 手机双端适配）
 - 构建：`compileSdk 34` / `minSdk 21` / `targetSdk 28`，Gradle 7.5 + AGP 7.4.2
 - 仓库：<https://github.com/aaabbc166/TVBOX>
 
+## 下载
+
+编译好的 Release APK 通过 GitHub Releases 发布（不再提交到仓库）：
+
+<https://github.com/aaabbc166/TVBOX/releases/latest>
+
+| APK | ABI | 品牌 | applicationId | 适用设备 |
+| --- | --- | --- | --- | --- |
+| `TVBox_release-arm64-generic.apk` | arm64-v8a | 通用 | `com.github.tvbox.osc.tk` | 64 位设备（推荐） |
+| `TVBox_release-arm64-hisense.apk` | arm64-v8a | 海信 | `com.github.hisense.osc.tk` | 海信电视 64 位 |
+| `TVBox_release-armeabi-generic.apk` | armeabi-v7a | 通用 | `com.github.tvbox.osc.tk` | 32 位设备 |
+| `TVBox_release-armeabi-hisense.apk` | armeabi-v7a | 海信 | `com.github.hisense.osc.tk` | 海信电视 32 位 |
+
 ## 功能特性
 
 | 模块 | 说明 |
