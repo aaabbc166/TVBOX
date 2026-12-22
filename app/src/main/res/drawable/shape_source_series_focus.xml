@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Focused State -->
+    <item android:state_focused="true">
+        <shape>
+            <corners android:radius="@dimen/vs_10" />
+            <solid android:color="?attr/color_theme" />
+            <stroke android:width="2mm" android:color="?attr/color_theme_light" />
+        </shape>
+    </item>
+    <!-- Default State -->
+    <item>
+        <shape>
+            <corners android:radius="@dimen/vs_10" />
+            <solid android:color="@color/surface_default" />
+            <stroke android:width="1mm" android:color="@color/border_default" />
+        </shape>
+    </item>
+</selector>

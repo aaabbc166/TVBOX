@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/vs_24" />
+    <solid android:color="@color/bg_dialog" />
+    <stroke android:width="2mm" android:color="@color/border_focused" />
+</shape>
