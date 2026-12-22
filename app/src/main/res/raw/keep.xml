@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MediaSettingDialog 通过 getIdentifier 按名称动态读取以下数组，需在资源收缩时保留 -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@array/media_content_*,@array/media_content_tag_*" />

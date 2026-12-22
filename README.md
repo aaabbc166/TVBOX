@@ -148,7 +148,7 @@ TVBoxOSC/
 - 本地依赖：`app/libs/xwalk_shared_library-23.53.589.4.aar`（XWalk 嗅探所需）、`thunder.jar`、`dec-0.1.2.jar`。`.gitignore` 中已用 `!app/libs/*.aar` 保留 `app/libs` 下的 aar，请勿删除该规则，否则克隆后会出现 `程序包 org.xwalk.core 不存在` 的编译错误。
 - 原生库：`app/src/main/jniLibs/<abi>/` 下为 IJK（`libijk*.so`）、P2P（`libp2p.so`）、迅雷 SDK（`libxl_*.so`）；QuickJS 原生库在 `quickjs/src/main/jniLibs/<abi>/`。
 - XWalk 运行时：仓库 `xwalk/` 目录自带 4 个 ABI 的 `crosswalk-apks-23.53.589.4-*.zip`，运行期由 `XWalkUtils` 下载或从该包解压加载。
-- 签名：当前 `app/build.gradle` 使用根目录 `tvbox.keystore` 示例密钥（密码 `tvbox123`），正式发布请替换为自己的 keystore。
+- 签名：仓库不包含 keystore。`app/build.gradle` 会读取根目录 `keystore.properties`（`storeFile`、`storePassword`、`keyAlias`、`keyPassword`），缺省查找 `tvbox.keystore`；若密钥文件不存在则自动回退到 debug 签名，保证新克隆可直接构建。正式发布请配置自己的 keystore，CI 可通过仓库 Secret `KEYSTORE_BASE64` 注入。
 - 更多构建与排错说明见 [BUILD_GUIDE.md](./BUILD_GUIDE.md) 与 [docs/wiki/12-构建运行与调试.md](./docs/wiki/12-构建运行与调试.md)。
 
 ## 注意事项

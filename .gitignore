@@ -11,6 +11,7 @@ proguardMapping.txt
 # 签名密钥文件不纳入版本管理
 *.keystore
 *.jks
+keystore.properties
 
 # Files for the ART/Dalvik VM
 *.dex

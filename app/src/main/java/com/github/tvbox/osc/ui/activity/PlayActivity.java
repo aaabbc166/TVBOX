@@ -177,7 +177,7 @@ public class PlayActivity extends BaseActivity {
         if (event.type == RefreshEvent.TYPE_SUBTITLE_SIZE_CHANGE) {
             mController.mSubtitleView.setTextSize((int) event.obj);
         }
-        if (event.type == RefreshEvent.TYPE_SET_DANMU_SETTINGS) {
+        if (event.type == RefreshEvent.TYPE_SET_DANMU_SETTINGS && event.obj instanceof Boolean) {
             setDanmuViewSettings((Boolean) event.obj);
         }
     }

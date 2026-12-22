@@ -107,19 +107,19 @@
             android:foregroundServiceType="mediaPlayback" />    
 
         <receiver android:name=".receiver.SearchReceiver"
-            android:exported="true">
+            android:exported="false">
             <intent-filter>
                 <action android:name="android.content.movie.search.Action" />
             </intent-filter>
         </receiver>
         <receiver android:name=".receiver.DetailReceiver"
-            android:exported="true">
+            android:exported="false">
             <intent-filter>
                 <action android:name="android.content.movie.detail.Action" />
             </intent-filter>
         </receiver>
         <receiver android:name=".receiver.CustomWebReceiver"
-            android:exported="true">
+            android:exported="false">
             <intent-filter>
                 <action android:name="android.content.movie.custom.web.Action" />
             </intent-filter>
