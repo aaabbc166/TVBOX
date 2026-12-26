@@ -1,5 +1,6 @@
 # TVBoxOSC
 源码来自：https://github.com/q215613905/TVBoxOS
+
 TVBoxOSC 是一个 Android 端影视聚合播放器（TV / 手机双端适配），应用本身不内置任何影视资源，而是通过用户提供的**配置地址**动态加载站点源、解析器、直播源与规则，提供统一界面、聚合搜索、点播播放、直播播放、网盘浏览与远程控制能力。
 
 - 语言：Java 8 为主，少量 Kotlin（如 `WebController.kt`、`JavaUtil.kt`）
